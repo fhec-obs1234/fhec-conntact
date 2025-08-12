@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Fuji-Haya Electric Corporation of the Philippines
+ORG:Fuji-Haya Electric Corporation of the Philippines
+TEL;TYPE=work,voice:+63-2-8819-5380
+TEL;TYPE=cell:+63-945-843-6912
+EMAIL;TYPE=work:j.perez@fujihayaelectric.com
+ADR;TYPE=work:;;2F Matrinco Building,2178 Chino Roces Ave.;Makati City;;1234;Philippines
+URL:https://fujihayaelectric.com
+NOTE:46 years of trusted electrical engineering expertise.
+END:VCARD
